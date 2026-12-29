@@ -1,0 +1,28 @@
+# Local environment and notebook cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Confidential data and working materials
+/data/
+/private/
+*.xlsx
+*.xls
+*.xlsm
+*.env
+.env.*
+
+# Allow only explicitly reviewed publication figures
+/artifacts/*
+!/artifacts/figures/
+/artifacts/figures/*
+!/artifacts/figures/mesh_erosion_associations.png
+!/artifacts/figures/mesh_erosion_associations.svg
+!/artifacts/figures/companion_banner.png
+
+# Local configuration
+.vscode/
+.DS_Store
+Thumbs.db
